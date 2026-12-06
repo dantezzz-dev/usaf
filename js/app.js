@@ -120,6 +120,11 @@ async function switchTab(tabName) {
         animateActiveNavBtn(activeNav);
     }
 
+    const mainEl = document.querySelector('main');
+    if (mainEl) {
+    mainEl.classList.toggle('memo-wide-mode', tabName === 'memo');
+    }
+
     const mobileMenu = document.getElementById('mobile-menu');
     if (mobileMenu) mobileMenu.classList.add('hidden');
 
@@ -132,6 +137,7 @@ async function switchTab(tabName) {
         else if (tabName === 'routes') renderRoutes(data);
         else if (tabName === 'statute') renderStatute(data);
         else if (tabName === 'acts') renderActs(data);
+        else if (tabName === 'memo') renderMemo(data);
         else renderPlaceholder(tabName, data);
     } catch (err) {
         renderLoadError(tabName, err.message);

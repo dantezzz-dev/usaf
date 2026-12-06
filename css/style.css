@@ -352,3 +352,11 @@ body {
 .marker-group:focus-visible {
     outline: none;
 }
+main.memo-wide-mode,
+.memo-wide-mode .max-w-5xl,
+.memo-wide-mode .max-w-6xl,
+.memo-wide-mode .max-w-7xl,
+.memo-wide-mode .container {
+    max-width: 100% !important;
+    width: 100% !important;
+}
