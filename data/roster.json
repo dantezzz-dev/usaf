@@ -1,0 +1,328 @@
+{
+  "title": "СОСТАВ ПОДРАЗДЕЛЕНИЯ USAF",
+  "subtitle": "Командование, инструкторский состав и личный состав подразделения",
+  "qualifications": {
+    "A": "Пилот Асс",
+    "H": "Старший пилот",
+    "P": "Пилот",
+    "S": "Стажер USAF"
+  },
+  "commander": {
+    "qual": "A",
+    "nickname": "misha Ownedovskiy",
+    "role": "Командир USAF",
+    "passport": "100001"
+  },
+  "deputies": [
+    {
+      "qual": "A",
+      "nickname": "Aleksandr Izmaylov",
+      "role": "Заместитель командира",
+      "passport": "100002"
+    },
+    {
+      "qual": "A",
+      "nickname": "Tiffany Bugattii",
+      "role": "Заместитель командира",
+      "passport": "100003"
+    },
+    {
+      "qual": "H",
+      "nickname": "Luna Nayt",
+      "role": "Заместитель командира",
+      "passport": "100004"
+    },
+    {
+      "qual": "H",
+      "nickname": "Blantsi Bugattii",
+      "role": "Заместитель командира",
+      "passport": "100005"
+    }
+  ],
+  "instructors": [
+    {
+      "qual": "H",
+      "nickname": "Finny Faith",
+      "role": "Инструктор USAF",
+      "passport": "100006"
+    }
+  ],
+  "personnel": [
+    {
+      "qual": "H",
+      "nickname": "Benzo Owned",
+      "role": "Личный состав",
+      "passport": "200001"
+    },
+    {
+      "qual": "H",
+      "nickname": "Platon Ownedez",
+      "role": "Личный состав",
+      "passport": "200002"
+    },
+    {
+      "qual": "H",
+      "nickname": "Takumi Owned",
+      "role": "Личный состав",
+      "passport": "200003"
+    },
+    {
+      "qual": "P",
+      "nickname": "Evgen King",
+      "role": "Личный состав",
+      "passport": "200004"
+    },
+    {
+      "qual": "P",
+      "nickname": "Xikaru Falcone",
+      "role": "Личный состав",
+      "passport": "200005"
+    },
+    {
+      "qual": "P",
+      "nickname": "Daniel Lis",
+      "role": "Личный состав",
+      "passport": "200006"
+    },
+    {
+      "qual": "P",
+      "nickname": "Artyom Ryazanov",
+      "role": "Личный состав",
+      "passport": "200007"
+    },
+    {
+      "qual": "P",
+      "nickname": "Cosmos Ross",
+      "role": "Личный состав",
+      "passport": "200008"
+    },
+    {
+      "qual": "P",
+      "nickname": "Borik Ross",
+      "role": "Личный состав",
+      "passport": "200009"
+    },
+    {
+      "qual": "P",
+      "nickname": "Mell Prince",
+      "role": "Личный состав",
+      "passport": "200010"
+    },
+    {
+      "qual": "P",
+      "nickname": "Kristina Olegovna",
+      "role": "Личный состав",
+      "passport": "200011"
+    },
+    {
+      "qual": "P",
+      "nickname": "Serega Fisher",
+      "role": "Личный состав",
+      "passport": "200012"
+    },
+    {
+      "qual": "P",
+      "nickname": "Hris Rohas",
+      "role": "Личный состав",
+      "passport": "200013"
+    },
+    {
+      "qual": "P",
+      "nickname": "Bob Neshvil",
+      "role": "Личный состав",
+      "passport": "200014"
+    },
+    {
+      "qual": "P",
+      "nickname": "Tori Raspadyan",
+      "role": "Личный состав",
+      "passport": "200015"
+    },
+    {
+      "qual": "P",
+      "nickname": "Banik Stalin",
+      "role": "Личный состав",
+      "passport": "200016"
+    },
+    {
+      "qual": "P",
+      "nickname": "Vick Ikedo",
+      "role": "Личный состав",
+      "passport": "200017"
+    },
+    {
+      "qual": "P",
+      "nickname": "Ray Dynastiya",
+      "role": "Личный состав",
+      "passport": "200018"
+    },
+    {
+      "qual": "P",
+      "nickname": "Ekaterina Kingston",
+      "role": "Личный состав",
+      "passport": "200019"
+    },
+    {
+      "qual": "P",
+      "nickname": "Artel Alvarez",
+      "role": "Личный состав",
+      "passport": "200020"
+    },
+    {
+      "qual": "P",
+      "nickname": "Jayson MacTavish",
+      "role": "Личный состав",
+      "passport": "200021"
+    },
+    {
+      "qual": "P",
+      "nickname": "Demetrio Togliatti",
+      "role": "Личный состав",
+      "passport": "200022"
+    },
+    {
+      "qual": "P",
+      "nickname": "Yamaha Owned",
+      "role": "Личный состав",
+      "passport": "200023"
+    },
+    {
+      "qual": "P",
+      "nickname": "Vincent VanHolland",
+      "role": "Личный состав",
+      "passport": "200024"
+    },
+    {
+      "qual": "P",
+      "nickname": "Guber VanHolland",
+      "role": "Личный состав",
+      "passport": "200025"
+    },
+    {
+      "qual": "P",
+      "nickname": "Zammis Madison",
+      "role": "Личный состав",
+      "passport": "200026"
+    },
+    {
+      "qual": "P",
+      "nickname": "Andrey Arasaka",
+      "role": "Личный состав",
+      "passport": "200027"
+    },
+    {
+      "qual": "S",
+      "nickname": "Jeffrey Royal",
+      "role": "Личный состав",
+      "passport": "200028"
+    },
+    {
+      "qual": "S",
+      "nickname": "Mikhail Kastl",
+      "role": "Личный состав",
+      "passport": "200029"
+    },
+    {
+      "qual": "S",
+      "nickname": "Leha Kastl",
+      "role": "Личный состав",
+      "passport": "200030"
+    },
+    {
+      "qual": "S",
+      "nickname": "Larry Reground",
+      "role": "Личный состав",
+      "passport": "200031"
+    },
+    {
+      "qual": "S",
+      "nickname": "Stasya Toxic",
+      "role": "Личный состав",
+      "passport": "200032"
+    },
+    {
+      "qual": "S",
+      "nickname": "Dimasta Kastl",
+      "role": "Личный состав",
+      "passport": "200033"
+    },
+    {
+      "qual": "S",
+      "nickname": "Wesker Kastl",
+      "role": "Личный состав",
+      "passport": "200034"
+    },
+    {
+      "qual": "S",
+      "nickname": "Stasya Kastl",
+      "role": "Личный состав",
+      "passport": "200035"
+    },
+    {
+      "qual": "S",
+      "nickname": "Helga Kastl",
+      "role": "Личный состав",
+      "passport": "200036"
+    },
+    {
+      "qual": "S",
+      "nickname": "Ali Cultov",
+      "role": "Личный состав",
+      "passport": "200037"
+    },
+    {
+      "qual": "S",
+      "nickname": "Johny Kastl",
+      "role": "Личный состав",
+      "passport": "200038"
+    },
+    {
+      "qual": "S",
+      "nickname": "Roman Osmanov",
+      "role": "Личный состав",
+      "passport": "200039"
+    },
+    {
+      "qual": "S",
+      "nickname": "Monte Kastl",
+      "role": "Личный состав",
+      "passport": "200040"
+    },
+    {
+      "qual": "S",
+      "nickname": "Abubakr Kastl",
+      "role": "Личный состав",
+      "passport": "200041"
+    },
+    {
+      "qual": "S",
+      "nickname": "Akuta Traur",
+      "role": "Личный состав",
+      "passport": "200042"
+    },
+    {
+      "qual": "S",
+      "nickname": "Nathan Wood",
+      "role": "Личный состав",
+      "passport": "200043"
+    },
+    {
+      "qual": "S",
+      "nickname": "Xsunder Undertaker",
+      "role": "Личный состав",
+      "passport": "200044"
+    },
+    {
+      "qual": "S",
+      "nickname": "Tommy Silent",
+      "role": "Личный состав",
+      "passport": "200045"
+    },
+    {
+      "qual": "S",
+      "nickname": "Danila Holland",
+      "role": "Личный состав",
+      "passport": "200046"
+    }
+  ]
+}

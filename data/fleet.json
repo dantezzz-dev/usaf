@@ -1,0 +1,117 @@
+{
+  "title": "АВИАПАРК И СХЕМА РАСПОЛОЖЕНИЯ",
+  "subtitle": "Лётная техника USAF на Fort Zancudo, авиаместа и вместимость бортов",
+  "map": {
+    "title": "Расположение летной техники",
+    "note": "Схема парковки и ангаров",
+    "sectorsTop": [
+      {
+        "code": "ВП / S1",
+        "label": "Свободно",
+        "active": false
+      },
+      {
+        "code": "S2",
+        "label": "Свободно",
+        "active": false
+      },
+      {
+        "code": "S3",
+        "label": "ARMY 24, 25, 34",
+        "active": true
+      },
+      {
+        "code": "S4",
+        "label": "ARMY 23",
+        "active": true
+      },
+      {
+        "code": "S5",
+        "label": "Свободно",
+        "active": false
+      }
+    ],
+    "hangar": {
+      "code": "АНГАР 0101",
+      "spots": "ARMY 35 • ARMY 36"
+    },
+    "bottomLeft": {
+      "code": "G6",
+      "label": "ARMY 47"
+    },
+    "road": "РУЛЁЖКА D1",
+    "bottomRight": {
+      "code": "G7",
+      "label": "Свободно"
+    },
+    "s6": {
+      "code": "S6",
+      "label": "ARMY 48, 49, 50"
+    }
+  },
+  "aircraft": [
+    {
+      "name": "Maverick",
+      "tag": "MV",
+      "spot": "ARMY 23",
+      "sector": "S4",
+      "capacity": 4,
+      "image": "assets/fleet/maverick.png",
+      "type": "Вертолёт"
+    },
+    {
+      "name": "Frogger",
+      "tag": "FG",
+      "spot": "ARMY 24, 25, 34",
+      "sector": "S3",
+      "capacity": 4,
+      "image": "assets/fleet/frogger.png",
+      "type": "Вертолёт"
+    },
+    {
+      "name": "Luxor",
+      "tag": "LUX",
+      "spot": "ARMY 35",
+      "sector": "АНГАР 0101",
+      "capacity": 10,
+      "image": "assets/fleet/luxor.png",
+      "type": "Самолёт"
+    },
+    {
+      "name": "Western Rogue",
+      "tag": "ROG",
+      "spot": "ARMY 36",
+      "sector": "АНГАР 0101",
+      "capacity": 2,
+      "image": "assets/fleet/rogue.png",
+      "type": "Самолёт"
+    },
+    {
+      "name": "Annihilator",
+      "tag": "AH",
+      "spot": "ARMY 47",
+      "sector": "G6",
+      "capacity": 6,
+      "image": "assets/fleet/annihilator.png",
+      "type": "Вертолёт"
+    },
+    {
+      "name": "Buckingham SuperVolito",
+      "tag": "SV",
+      "spot": "ARMY 48",
+      "sector": "S6",
+      "capacity": 4,
+      "image": "assets/fleet/volito.png",
+      "type": "Вертолёт"
+    },
+    {
+      "name": "Nagasaki Havok",
+      "tag": "HV",
+      "spot": "ARMY 49, 50",
+      "sector": "S6",
+      "capacity": 1,
+      "image": "assets/fleet/havok.png",
+      "type": "Вертолёт"
+    }
+  ]
+}

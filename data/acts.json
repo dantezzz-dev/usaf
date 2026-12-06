@@ -1,0 +1,286 @@
+{
+  "title": "НОРМАТИВНО-ПРАВОВЫЕ АКТЫ",
+  "subtitle": "Реестр Конституции, конституционных законов, кодексов и законов штата Сан-Андреас",
+  "sections": [
+    {
+      "id": "constitution-and-const-laws",
+      "title": "Конституция и конституционные законы",
+      "description": "Основной закон и акты конституционного уровня",
+      "items": [
+        {
+          "code": "КШ СА",
+          "title": "Конституция штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/konstitutsiya-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364587/",
+          "tag": "Важно"
+        },
+        {
+          "code": "КЗ о Сенате",
+          "title": "Конституционный закон \"О Сенате штата Сан-Андреас\" (редакция от 04 Ноября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/konstitutsionnyi-zakon-o-senate-shtata-san-andreas-redaktsiya-ot-04-noyabrya-2026-goda.3427910/",
+          "tag": "Важно"
+        },
+        {
+          "code": "КЗ о судебной системе",
+          "title": "Конституционный закон \"О судебной системе штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/konstitutsionnyi-zakon-o-sudebnoi-sisteme-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364601/",
+          "tag": "Важно"
+        },
+        {
+          "code": "КЗ о Правительстве",
+          "title": "Конституционный закон \"О Правительстве штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/konstitutsionnyi-zakon-o-pravitel-stve-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364640/",
+          "tag": "Закон"
+        },
+        {
+          "code": "КЗ о ЧП и ВП",
+          "title": "Конституционный закон \"О чрезвычайном и военном положении\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/konstitutsionnyi-zakon-o-chrezvychainom-i-voyennom-polozhenii-redaktsiya-ot-23-oktyabrya-2026-goda.3364623/",
+          "tag": "SANG / USAF"
+        }
+      ]
+    },
+    {
+      "id": "codes",
+      "title": "Кодексы",
+      "description": "Кодифицированные акты штата Сан-Андреас",
+      "items": [
+        {
+          "code": "УК",
+          "title": "Уголовный кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/ugolovnyi-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364593/",
+          "tag": "Важно"
+        },
+        {
+          "code": "ПК",
+          "title": "Процессуальный кодекс штата Сан-Андреас (редакция от 15 Ноября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/protsessual-nyi-kodeks-shtata-san-andreas-redaktsiya-ot-15-noyabrya-2026-goda.3364588/",
+          "tag": "Важно"
+        },
+        {
+          "code": "КоАП",
+          "title": "Кодекс об Административных правонарушениях штата Сан-Андреас (редакция от 10 Ноября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/kodeks-ob-administrativnykh-pravonarusheniyakh-shtata-san-andreas-redaktsiya-ot-10-noyabrya-2026-goda.3364595/",
+          "tag": "Важно"
+        },
+        {
+          "code": "ГК",
+          "title": "Гражданский кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/grazhdanskii-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364592/",
+          "tag": "Важно"
+        },
+        {
+          "code": "ДК",
+          "title": "Дорожный кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/dorozhnyi-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364591/",
+          "tag": "Важно"
+        },
+        {
+          "code": "ТК",
+          "title": "Трудовой кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/trudovoi-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364585/",
+          "tag": "Важно"
+        },
+        {
+          "code": "ВК",
+          "title": "Воздушный кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/vozdushnyi-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364617/",
+          "tag": "SANG / USAF"
+        },
+        {
+          "code": "ЭК",
+          "title": "Этический кодекс штата Сан-Андреас (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/eticheskii-kodeks-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364589/",
+          "tag": "Важно"
+        }
+      ]
+    },
+    {
+      "id": "security-and-agencies",
+      "title": "Силовые ведомства, безопасность и надзор",
+      "description": "Законы о службах безопасности, обороне, правопорядке и тайне",
+      "items": [
+        {
+          "code": "ФЗ о SANG",
+          "title": "Закон \"О Национальной Гвардии штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-natsional-noi-gvardii-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364631/",
+          "tag": "SANG / USAF"
+        },
+        {
+          "code": "ФЗ о FIB",
+          "title": "Закон \"О Федеральном Расследовательском Бюро\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-federal-nom-rassledovatel-skom-byuro-redaktsiya-ot-23-oktyabrya-2026-goda.3364642/",
+          "tag": "Силовые"
+        },
+        {
+          "code": "ФЗ о USSS",
+          "title": "Закон “О деятельности Секретной Службы Соединенных Штатов Америки в штате Сан-Андреас” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-deyatel-nosti-sekretnoi-sluzhby-soyedinennykh-shtatov-ameriki-v-shtate-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364627/",
+          "tag": "Силовые"
+        },
+        {
+          "code": "ФЗ о LSPD",
+          "title": "Закон \"О Полицейском Департаменте города Лос-Сантос\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-politseiskom-departamente-goroda-los-santos-redaktsiya-ot-23-oktyabrya-2026-goda.3364625/",
+          "tag": "Силовые"
+        },
+        {
+          "code": "ФЗ о LSCSD",
+          "title": "Закон \"О Департаменте Шерифа округа Блейн\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-departamente-sherifa-okruga-blein-redaktsiya-ot-23-oktyabrya-2026-goda.3364626/",
+          "tag": "Силовые"
+        },
+        {
+          "code": "ФЗ об УТ",
+          "title": "Закон \"Об Управлении тюрем Штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-upravlenii-tyurem-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364632/",
+          "tag": "Силовые"
+        },
+        {
+          "code": "ФЗ о Прокуратуре",
+          "title": "Закон \"О деятельности офиса Генерального прокурора Штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-deyatel-nosti-ofisa-general-nogo-prokurora-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364638/",
+          "tag": "Право"
+        },
+        {
+          "code": "ФЗ об Адвокатуре",
+          "title": "Закон \"Об адвокатуре и адвокатской деятельности в штате Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-advokature-i-advokat-skoi-deyatel-nosti-v-shtate-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364637/",
+          "tag": "Право"
+        },
+        {
+          "code": "ФЗ о Неприкосновенности",
+          "title": "Закон \"Об обеспечении неприкосновенности государственных служащих\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-obespechenii-neprikosnovennosti-gosudarstvennykh-sluzhashchikh-redaktsiya-ot-23-oktyabrya-2026-goda.3364618/",
+          "tag": "Право"
+        },
+        {
+          "code": "ФЗ об ОРД",
+          "title": "Закон “Об оперативно-розыскной деятельности” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-operativno-rozysknoi-deyatel-nosti-redaktsiya-ot-23-oktyabrya-2026-goda.3364615/",
+          "tag": "Безопасность"
+        },
+        {
+          "code": "ФЗ о СНБ",
+          "title": "Закон \"О Совете Национальной Безопасности штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-sovete-natsional-noi-bezopasnosti-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364609/",
+          "tag": "Безопасность"
+        },
+        {
+          "code": "ФЗ об Ордерах",
+          "title": "Закон \"О системе ордеров штата Сан-Андреас” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-sisteme-orderov-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364608/",
+          "tag": "Право"
+        },
+        {
+          "code": "ФЗ о Гостайне",
+          "title": "Закон “О государственной тайне в Штате Сан-Андреас“ (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-gosudarstvennoi-taine-v-shtate-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364624/",
+          "tag": "Безопасность"
+        },
+        {
+          "code": "ФЗ о ПДТ",
+          "title": "Закон \"О противодействии терроризму\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-protivodeistvii-terrorizmu-redaktsiya-ot-23-oktyabrya-2026-goda.3364644/",
+          "tag": "Безопасность"
+        },
+        {
+          "code": "ФЗ о ПЭД",
+          "title": "Закон “О противодействии экстремистской деятельности” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-protivodeistvii-ekstremist-skoi-deyatel-nosti-redaktsiya-ot-23-oktyabrya-2026-goda.3364613/",
+          "tag": "Безопасность"
+        }
+      ]
+    },
+    {
+      "id": "other-laws-and-acts",
+      "title": "Остальные законы и судебные акты",
+      "description": "Социальные, экономические, отраслевые законы и прецеденты",
+      "items": [
+        {
+          "code": "ФЗ об Оружии",
+          "title": "Закон \"О регулировании оборота оружия, боеприпасов и спецсредств в штате Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-regulirovanii-oborota-oruzhiya-boyepripasov-i-spetssredstv-v-shtate-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364620/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Собраниях",
+          "title": "Закон \"О собраниях, митингах и публичных мероприятиях\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-sobraniyakh-mitingakh-i-publichnykh-meropriyatiyakh-redaktsiya-ot-23-oktyabrya-2026-goda.3364614/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ об Обращениях",
+          "title": "Закон “О порядке рассмотрения обращений граждан” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-poryadke-rassmotreniya-obrashchenii-grazhdan-redaktsiya-ot-23-oktyabrya-2026-goda.3408419/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Партиях",
+          "title": "Закон “О политических партиях на территории штата Сан-Андреас” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-politicheskikh-partiyakh-na-territorii-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364645/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Наградах",
+          "title": "Закон \"О наградах и знаках отличия в штате Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-nagradakh-i-znakakh-otlichiya-v-shtate-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364641/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Пенсиях",
+          "title": "Закон \"О Пенсионном обеспечении штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-pensionnom-obespechenii-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364607/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ об Охоте",
+          "title": "Закон \"Об охоте и сохранении охотничьих ресурсов\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-okhote-i-sokhranenii-okhotnich-ikh-resursov-redaktsiya-ot-23-oktyabrya-2026-goda.3364611/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Рыболовстве",
+          "title": "Закон \"О рыболовстве и сохранении водных биологических ресурсов\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-rybolovstve-i-sokhranenii-vodnykh-biologicheskikh-resursov-redaktsiya-ot-23-oktyabrya-2026-goda.3364639/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ об EMS",
+          "title": "Закон \"О деятельности Экстренной Медицинской Службы штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-deyatel-nosti-ekstrennoi-meditsinskoi-sluzhby-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364630/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о СМИ",
+          "title": "Закон \"О средствах массовой информации\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-sredstvakh-massovoi-informatsii-redaktsiya-ot-23-oktyabrya-2026-goda.3364629/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Предпр. деят.",
+          "title": "Закон \"О предпринимательской деятельности\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-o-predprinimatel-skoi-deyatel-nosti-redaktsiya-ot-23-oktyabrya-2026-goda.3364622/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ об Аренде госим.",
+          "title": "Закон \"Об аренде государственного имущества Штата Сан-Андреас\" (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-arende-gosudarstvennogo-imushchestva-shtata-san-andreas-redaktsiya-ot-23-oktyabrya-2026-goda.3364621/",
+          "tag": "Закон"
+        },
+        {
+          "code": "ФЗ о Животных",
+          "title": "Закон “Об ответственном обращении с животными” (редакция от 23 Октября 2026 года)",
+          "url": "https://forum.gta5rp.com/threads/zakon-ob-otvet-stvennom-obrashchenii-s-zhivotnymi-redaktsiya-ot-23-oktyabrya-2026-goda.3364604/",
+          "tag": "Закон"
+        },
+        {
+          "code": "Прецеденты",
+          "title": "Судебные прецеденты и толкования",
+          "url": "https://forum.gta5rp.com/threads/sudebnyye-pretsedenty-i-tolkovaniya.3364599/",
+          "tag": "Важно"
+        }
+      ]
+    }
+  ]
+}

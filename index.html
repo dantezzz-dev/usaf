@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA5RP | United States Air Force — Blaine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="js/config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-vzp-orange selection:text-black">
+    <canvas id="bg-grid-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75"></canvas>
+
+    <header class="bg-[#0e0e0e]/95 backdrop-blur-md border-b border-[#1f1f1f] sticky top-0 z-40">
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+                <div class="flex items-center space-x-6">
+                    <div class="flex items-center space-x-2 cursor-pointer" onclick="switchTab('dashboard')">
+                        <span class="text-vzp-orange text-lg font-black tracking-tighter">★ GTA5RP</span>
+                        <span class="text-vzp-textMuted font-mono text-sm">|</span>
+                        <span class="text-white font-black text-sm tracking-wide">United States Air Force</span>
+                    </div>
+
+                    <nav class="hidden lg:flex items-center space-x-1 text-xs font-bold uppercase tracking-wider">
+                        <button onclick="switchTab('dashboard')" id="nav-dashboard" class="nav-btn px-3 py-2 text-vzp-orange border-b-2 border-vzp-orange">
+                            Главная
+                        </button>
+                        <button onclick="switchTab('roster')" id="nav-roster" class="nav-btn px-3 py-2 text-vzp-textMuted hover:text-white border-b-2 border-transparent">
+                            Состав
+                        </button>
+                        <button onclick="switchTab('statute')" id="nav-statute" class="nav-btn px-3 py-2 text-vzp-textMuted hover:text-white border-b-2 border-transparent">
+                            Устав
+                        </button>
+                        <button onclick="switchTab('acts')" id="nav-acts" class="nav-btn px-3 py-2 text-vzp-textMuted hover:text-white border-b-2 border-transparent">
+                            Нормативно-правовые акты
+                        </button>
+                        <button onclick="switchTab('fleet')" id="nav-fleet" class="nav-btn px-3 py-2 text-vzp-textMuted hover:text-white border-b-2 border-transparent">
+                            Техника
+                        </button>
+                        <button onclick="switchTab('memo')" id="nav-memo" class="nav-btn px-3 py-2 text-vzp-textMuted hover:text-white border-b-2 border-transparent">
+                            Памятка
+                        </button>
+                    </nav>
+                </div>
+
+                <button onclick="toggleMobileMenu()" class="lg:hidden text-vzp-textMuted hover:text-white p-2">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden bg-[#121212] border-b border-[#222222] px-4 py-3 space-y-2 text-xs font-bold uppercase">
+                <button onclick="switchTab('dashboard')" class="block w-full text-left py-2 text-vzp-orange">Главная</button>
+                <button onclick="switchTab('roster')" class="block w-full text-left py-2 text-vzp-textMuted hover:text-white">Состав</button>
+                <button onclick="switchTab('statute')" class="block w-full text-left py-2 text-vzp-textMuted hover:text-white">Устав</button>
+                <button onclick="switchTab('acts')" class="block w-full text-left py-2 text-vzp-textMuted hover:text-white">Нормативно-правовые акты</button>
+                <button onclick="switchTab('fleet')" class="block w-full text-left py-2 text-vzp-textMuted hover:text-white">Техника</button>
+                <button onclick="switchTab('memo')" class="block w-full text-left py-2 text-vzp-textMuted hover:text-white">Памятка</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-6 flex-grow w-full space-y-6">
+
+        <!-- ================= TAB 1: DASHBOARD (ГЛАВНАЯ) ================= -->
+        <section id="tab-dashboard" class="tab-content space-y-6">
+            <div class="border-b border-[#222222] pb-5">
+                <div class="flex items-center space-x-3 mb-1">
+                    <i class="fa-solid fa-jet-fighter text-vzp-orange text-lg"></i>
+                    <h1 id="hero-title" class="text-2xl font-black text-white tracking-tight uppercase">UNITED STATES AIR FORCE — BLAINE</h1>
+                </div>
+                <p id="hero-subtitle" class="text-xs text-vzp-textMuted font-mono">Военно-воздушные силы San Andreas National Guard</p>
+            </div>
+
+            <div class="gta-card p-6 rounded-lg bracket-box bracket-box-inner bg-[#141414]">
+                <h2 id="law-heading" class="text-sm font-bold text-vzp-orange uppercase mb-2 font-mono flex items-center tracking-wider">
+                    <i class="fa-solid fa-scale-balanced mr-2"></i> Законодательная база — Пункт 8
+                </h2>
+                <p id="law-text" class="text-sm text-slate-200 leading-relaxed font-sans"></p>
+            </div>
+
+            <div id="tasks-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </section>
+
+        <!-- ================= TAB 2: ROSTER (СОСТАВ) ================= -->
+        <section id="tab-roster" class="tab-content space-y-6 hidden">
+            <div class="border-b border-[#222222] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <h2 id="roster-title" class="text-xl font-black text-white uppercase tracking-tight">СОСТАВ ПОДРАЗДЕЛЕНИЯ USAF</h2>
+                    <p id="roster-subtitle" class="text-xs text-vzp-textMuted mt-1">Командование, инструкторский состав и пилоты квалификаций P / H / A</p>
+                </div>
+                <div id="roster-legend" class="text-[11px] font-mono text-vzp-textMuted"></div>
+            </div>
+
+            <div id="commander-card"></div>
+
+            <div class="space-y-3">
+                <h3 id="deputies-heading" class="text-xs font-bold text-white uppercase font-mono tracking-wider flex items-center">
+                    <i class="fa-solid fa-shield text-vzp-orange mr-2"></i> Заместители командира (4)
+                </h3>
+                <div id="deputies-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+            </div>
+
+            <div class="gta-card rounded-lg overflow-hidden">
+                <div class="p-4 border-b border-[#222222] flex justify-between items-center">
+                    <h3 id="personnel-heading" class="text-xs font-bold text-white uppercase font-mono tracking-wider">
+                        <i class="fa-solid fa-users text-vzp-orange mr-2"></i> Инструкторский и лётный состав
+                    </h3>
+                    <span id="personnel-count" class="text-[11px] font-mono text-vzp-textMuted">Позиций: 0</span>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs font-mono">
+                        <thead class="bg-[#161616] text-vzp-textMuted uppercase border-b border-[#222222]">
+                            <tr>
+                                <th class="py-3 px-4">#</th>
+                                <th class="py-3 px-4">Квалификация и Никнейм</th>
+                                <th class="py-3 px-4">Роль в подразделении</th>
+                                <th class="py-3 px-4 text-right">№ паспорта</th>
+                            </tr>
+                        </thead>
+                        <tbody id="personnel-tbody" class="divide-y divide-[#1f1f1f]"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAB 3: STATUTE (УСТАВ) ================= -->
+        <section id="tab-statute" class="tab-content space-y-6 hidden">
+            <div class="border-b border-[#222222] pb-4">
+                <h2 id="statute-title" class="text-xl font-black text-white uppercase tracking-tight">УСТАВ USAF</h2>
+                <p id="statute-subtitle" class="text-xs text-vzp-textMuted mt-1">Официальный свод правил и регламент военно-воздушных сил</p>
+            </div>
+            <div id="statute-body"></div>
+        </section>
+
+        <!-- ================= TAB 4: ACTS (НОРМАТИВНО-ПРАВОВЫЕ АКТЫ) ================= -->
+        <section id="tab-acts" class="tab-content space-y-6 hidden">
+            <div class="border-b border-[#222222] pb-4">
+                <h2 id="acts-title" class="text-xl font-black text-white uppercase tracking-tight">НОРМАТИВНО-ПРАВОВЫЕ АКТЫ</h2>
+                <p id="acts-subtitle" class="text-xs text-vzp-textMuted mt-1">Приказы штаба, указы командования и законы штата San Andreas</p>
+            </div>
+            <div id="acts-body"></div>
+        </section>
+
+        <!-- ================= TAB 5: FLEET & AIRFIELD LAYOUT (ТЕХНИКА) ================= -->
+        <section id="tab-fleet" class="tab-content space-y-6 hidden">
+            <div class="border-b border-[#222222] pb-4">
+                <h2 id="fleet-title" class="text-xl font-black text-white uppercase tracking-tight">АВИАПАРК И СХЕМА РАСПОЛОЖЕНИЯ</h2>
+                <p id="fleet-subtitle" class="text-xs text-vzp-textMuted mt-1">Лётная техника USAF на Fort Zancudo, авиаместа и вместимость бортов</p>
+            </div>
+
+            <div class="gta-card p-6 rounded-lg bracket-box bracket-box-inner space-y-4">
+                <div class="flex items-center justify-between border-b border-[#222222] pb-3">
+                    <h3 id="map-title" class="text-sm font-bold text-white uppercase font-mono flex items-center">
+                        <i class="fa-solid fa-map-location-dot text-vzp-orange mr-2"></i> Расположение летной техники (Fort Zancudo Airfield Map)
+                    </h3>
+                    <span id="map-note" class="text-[11px] font-mono text-vzp-textMuted">Схема парковки и ангаров</span>
+                </div>
+                <div id="airfield-map" class="bg-black border border-[#282828] p-4 rounded-lg font-mono text-xs overflow-x-auto"></div>
+            </div>
+
+            <div id="fleet-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- ================= TAB 6: MEMO (ПАМЯТКА) ================= -->
+        <section id="tab-memo" class="tab-content space-y-6 hidden">
+            <div class="border-b border-[#222222] pb-4">
+                <h2 id="memo-title" class="text-xl font-black text-white uppercase tracking-tight">ПАМЯТКА ЛИЧНОГО СОСТАВА</h2>
+                <p id="memo-subtitle" class="text-xs text-vzp-textMuted mt-1">Квалификации, маршруты TR-1 / TR-2 и рабочие алгоритмы USAF</p>
+            </div>
+            <div id="memo-body"></div>
+        </section>
+
+    </main>
+
+    <footer class="relative z-10 border-t border-[#1c1c1c] bg-[#0c0c0c] mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] font-mono text-vzp-textMuted">
+            <span>★ GTA5RP | United States Air Force — Blaine</span>
+        </div>
+    </footer>
+
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/dresscode.js"></script>
+    <script defer src="js/roster.js"></script>
+    <script defer src="js/fleet.js"></script>
+    <script defer src="js/routes.js"></script>
+    <script defer src="js/statute.js"></script>
+    <script defer src="js/acts.js"></script>
+    <script defer src="js/app.js"></script>
+</body>
+</html>

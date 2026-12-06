@@ -1,0 +1,354 @@
+body {
+    background-color: #0d0d0d;
+    color: #efefef;
+    font-family: 'Inter', sans-serif;
+}
+
+.gta-card {
+    position: relative;
+    background-color: #121212;
+    border: 1px solid #222222;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.gta-card:hover {
+    border-color: #333333;
+}
+
+.bracket-box {
+    position: relative;
+}
+
+.bracket-box::before,
+.bracket-box::after,
+.bracket-box-inner::before,
+.bracket-box-inner::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-color: #444444;
+    pointer-events: none;
+    transition: border-color 0.2s ease;
+}
+
+.gta-card:hover .bracket-box::before,
+.gta-card:hover .bracket-box::after {
+    border-color: #ff6600;
+}
+
+.bracket-box::before {
+    top: -1px;
+    left: -1px;
+    border-top: 2px solid;
+    border-left: 2px solid;
+}
+
+.bracket-box::after {
+    top: -1px;
+    right: -1px;
+    border-top: 2px solid;
+    border-right: 2px solid;
+}
+
+.bracket-box-inner::before {
+    bottom: -1px;
+    left: -1px;
+    border-bottom: 2px solid;
+    border-left: 2px solid;
+}
+
+.bracket-box-inner::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 2px solid;
+    border-right: 2px solid;
+}
+
+.qual-badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 4px;
+    line-height: 1.35;
+}
+
+.qual-A {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+}
+
+.qual-H {
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.qual-P {
+    color: #34d399;
+    background: rgba(52, 211, 153, 0.14);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.qual-S {
+    color: #9ca3af;
+    background: rgba(156, 163, 175, 0.14);
+    border: 1px solid rgba(156, 163, 175, 0.35);
+}
+
+/* Анимации переключения разделов и навигации */
+@keyframes tabFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes navGlowIn {
+    from {
+        opacity: 0.65;
+        filter: drop-shadow(0 0 0 rgba(255, 106, 0, 0));
+    }
+    to {
+        opacity: 1;
+        filter: drop-shadow(0 0 8px rgba(255, 106, 0, 0.45));
+    }
+}
+
+.tab-animate-in {
+    animation: tabFadeIn 0.19s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.nav-animate-in {
+    animation: navGlowIn 0.21s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Модальные окна просмотра */
+.media-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(4px);
+}
+
+.media-lightbox.is-open {
+    display: flex;
+}
+
+/* Стили интерактивной схемы аэродрома */
+.airfield-info-banner {
+    margin-top: 0.75rem;
+    min-height: 76px;
+    padding: 0.875rem;
+    border-radius: 0.5rem;
+    background-color: #16120d;
+    border: 1px solid rgba(255, 102, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+    .airfield-info-banner {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+.road-fill {
+    fill: #232323;
+    stroke: #3a3a3a;
+    stroke-width: 2;
+}
+
+.road-label {
+    fill: #d4d4d8;
+    font-size: 18px;
+    font-weight: 700;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+.sector-box {
+    fill: #121212;
+    stroke: #4b5563;
+    stroke-width: 4;
+    rx: 3;
+    transition: fill 0.15s ease, stroke 0.15s ease, filter 0.15s ease;
+}
+
+.sector-active {
+    fill: #17120c;
+    stroke: #ff6a00;
+    stroke-width: 4;
+    rx: 3;
+    transition: fill 0.15s ease, stroke 0.15s ease, filter 0.15s ease;
+}
+
+.sector-title {
+    fill: #f4f4f5;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.sector-title-active {
+    fill: #ff8c38;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.hangar-box {
+    fill: #070707;
+    stroke: #ff6a00;
+    stroke-width: 3;
+    rx: 3;
+    transition: fill 0.15s ease, stroke 0.15s ease, filter 0.15s ease;
+}
+
+.hangar-title {
+    fill: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.marker-dark {
+    fill: #ff6a00;
+    stroke: #09090b;
+    stroke-width: 1.5;
+    transition: transform 0.15s ease, fill 0.15s ease;
+}
+
+.marker-light {
+    fill: #ffffff;
+    stroke: #ff6a00;
+    stroke-width: 1.5;
+    transition: transform 0.15s ease, fill 0.15s ease;
+}
+
+.marker-num {
+    fill: #e4e4e7;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.g-label {
+    fill: #a1a1aa;
+    font-size: 14px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.road-caption {
+    fill: #71717a;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-anchor: middle;
+}
+
+.spot-group {
+    cursor: pointer;
+}
+
+.spot-group.is-hovered rect,
+.spot-group.is-parent-active rect {
+    fill: #26180c;
+    stroke: #ff9447;
+    stroke-width: 4.5;
+}
+
+.spot-group.is-selected rect {
+    fill: #2e1b0b;
+    stroke: #ffb37a;
+    stroke-width: 5;
+    filter: drop-shadow(0 0 8px rgba(255, 106, 0, 0.45));
+}
+
+.marker-group {
+    cursor: pointer;
+}
+
+.marker-group.is-hovered .marker-dark,
+.marker-group.is-hovered .marker-light,
+.marker-group.is-parent-active .marker-dark,
+.marker-group.is-parent-active .marker-light {
+    fill: #ffb37a;
+    stroke: #ffffff;
+}
+
+.marker-group.is-selected .marker-dark,
+.marker-group.is-selected .marker-light {
+    fill: #ffffff;
+    stroke: #ff6a00;
+    stroke-width: 2.2;
+    filter: drop-shadow(0 0 6px rgba(255, 140, 56, 0.8));
+}
+
+.marker-group.is-hovered .marker-num,
+.marker-group.is-selected .marker-num {
+    fill: #ff9447;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tab-animate-in,
+    .nav-animate-in {
+        animation: none;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff6600;
+}
+.marker-group {
+    cursor: pointer;
+    transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.marker-group polygon,
+.marker-group text {
+    transition: fill 0.2s ease, stroke 0.2s ease, filter 0.2s ease;
+}
+
+.marker-group:hover polygon,
+.marker-group:focus-visible polygon {
+    fill: #ff6a00;
+    stroke: #ffd1b3;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 6px rgba(255, 106, 0, 0.85));
+}
+
+.marker-group:hover text,
+.marker-group:focus-visible text {
+    fill: #ffffff;
+    filter: drop-shadow(0 0 5px rgba(255, 106, 0, 0.9));
+}
+
+.marker-group:focus-visible {
+    outline: none;
+}
